@@ -25,3 +25,23 @@ Document_QA_Project/
 ├── requirements.txt     # Project dependencies
 ├── .env.example         # Template for API credentials
 └── README.md            # Project documentation
+
+Setup and Installation
+1. Clone the repository
+git clone [https://github.com/yourusername/Document_QA_Project.git](https://github.com/yourusername/Document_QA_Project.git)
+cd Document_QA_Project
+
+2. Install dependencies
+pip install -r requirements.txt
+
+3. Set up your API Key (CRITICAL STEP)
+You must generate your own free AI key to run this system.
+Go to Google AI Studio, sign in, and click "Create API Key".
+In this project folder, find the file named .env.example.
+Rename that file to exactly .env (do not forget the dot at the beginning).
+Open your new .env file and replace paste_your_key_here with your actual key:
+
+GEMINI_API_KEY=YourGeneratedKeyGoesHere...
+
+4. Run the Application
+python main.py
