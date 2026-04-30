@@ -28,7 +28,7 @@ Document_QA_Project/
 
 Setup and Installation
 1. Clone the repository
-git clone [https://github.com/yourusername/Document_QA_Project.git](https://github.com/yourusername/Document_QA_Project.git)
+git clone https://github.com/AdenFatima/Document_QA_Project.git
 cd Document_QA_Project
 
 2. Install dependencies
