@@ -37,9 +37,10 @@ def ask_ai_question(document_text, question, file_path=None):
             
         else:
             # If it's a standard text PDF, just send the text
+
             prompt = f"""
             Based ONLY on the following document text, answer the user's question. 
-            If the answer is not in the text, say you don't know.
+            If the answer is not in the text, reply EXACTLY with: "Sorry, I don't know. The answer is not present in the provided document. Please ask a question relevant to its contents."
             
             Document Text:
             {document_text}
